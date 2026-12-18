@@ -4,5 +4,5 @@
 ![punch-out-ko](https://github.com/user-attachments/assets/ecc02816-7593-4d15-a44c-9d1556e4ee87)
 ![punch-out-don-flamenco](https://github.com/user-attachments/assets/a0773dd5-4e4f-4f09-bd72-b219ddf4513a)
 
-# hey!! follow me on twitter or something ^_^
+# hey!! c*h w me or something ^_^
 
