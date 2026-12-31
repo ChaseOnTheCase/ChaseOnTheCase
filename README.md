@@ -1,6 +1,6 @@
 <div align="center">
 
-# <span style="color:#FFD43B">The real Chase from Paw Patrol</span> <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px">
+# <span style="color:#FFD43B">The real Chase from Paw Patrol</span> <img src="https://media.giphy.com/media/H2zamsWAMNU0FXv8XC/giphy.gif" width="30px">
 
 ### <span style="color:#4DA6FF">C*H heavily encouraged!</span>
 
